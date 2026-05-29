@@ -1,0 +1,23 @@
+{
+  "name": "吃啥啊",
+  "appid": "__UNI__CHISHA_A",
+  "description": "一个懂用户情绪状态的 AI 饭点决策助手",
+  "versionName": "0.1.0",
+  "versionCode": "100",
+  "transformPx": false,
+  "mp-weixin": {
+    "appid": "",
+    "setting": {
+      "urlCheck": false,
+      "es6": true,
+      "postcss": true,
+      "minified": true
+    },
+    "usingComponents": true,
+    "permission": {
+      "scope.userLocation": {
+        "desc": "用于为你推荐附近更合适的餐厅"
+      }
+    }
+  }
+}
